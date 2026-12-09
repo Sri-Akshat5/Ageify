@@ -1,0 +1,14 @@
+services:
+  ageify:
+    build:
+      context: .
+      dockerfile: Dockerfile.hf
+    ports:
+      - "7860:7860"
+    environment:
+      - AI_WEIGHTS_DIR=/app/weights
+      - AI_DEVICE=cpu
+    volumes:
+      - ./ai-engine/weights:/app/weights
+    restart: unless-stopped
+

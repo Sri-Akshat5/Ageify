@@ -1,0 +1,15 @@
+model_name: "facial_landmarks_68_cnn"
+model_version: "1.0.0"
+dataset: "landmarks_68"
+require_commercial_license: false
+input_size: 224
+num_landmarks: 68
+batch_size: 32
+epochs: 50
+patience: 8
+learning_rate: 0.001
+seed: 42
+device: "auto"
+checkpoint_dir: "weights/checkpoints/facial_landmarks"
+onnx_path: "weights/facial_landmarks.onnx"
+

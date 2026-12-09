@@ -1,0 +1,17 @@
+model_name: "age_estimation_resnet"
+model_version: "1.0.0"
+datasets:
+  - "agedb"
+  - "utkface"
+require_commercial_license: false
+architecture: "ordinal_resnet34_age" # options: lightweight_cnn, custom_resnet18_age, ordinal_resnet18_age, ordinal_resnet34_age
+input_size: 224
+batch_size: 32
+epochs: 50
+patience: 10
+learning_rate: 0.001
+seed: 42
+device: "auto"
+checkpoint_dir: "weights/checkpoints/age_estimation"
+onnx_path: "weights/age_estimation.onnx"
+

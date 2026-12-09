@@ -1,0 +1,27 @@
+{
+  "modelName": "age_estimation_resnet",
+  "modelType": "AGE_ESTIMATION",
+  "modelVersion": "1.0.0",
+  "architecture": "custom_resnet18_age",
+  "trainedAt": "2026-12-01T09:30:54.348404+00:00",
+  "datasetVersions": {
+    "agedb": "1.0.0",
+    "utkface": "1.0.0"
+  },
+  "datasetLicenses": {
+    "agedb": "Academic / Research Only",
+    "utkface": "Non-Commercial Research"
+  },
+  "metrics": {
+    "mae": 8.6891,
+    "rmse": 11.9864,
+    "cs3": 0.2753,
+    "cs5": 0.4175,
+    "falseAdultAcceptanceRate": 0.3816,
+    "falseAdultRejectionRate": 0.0144,
+    "calibratedMargin90Pct": 19.517
+  },
+  "checksumSha256": "9405b7adaf2d96a2a4410b309665a887141036b74ed7c8e260729409e27bcbbc",
+  "artifactPath": "weights\\age_estimation.onnx",
+  "status": "EVALUATION"
+}

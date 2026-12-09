@@ -1,0 +1,19 @@
+{
+  "modelName": "face_detection_cnn",
+  "modelType": "FACE_DETECTION",
+  "modelVersion": "1.0.0",
+  "architecture": "CustomFaceDetectorCNN",
+  "trainedAt": "2026-11-28T16:24:05.673905+00:00",
+  "datasetVersions": {
+    "wider_face": "1.0.0"
+  },
+  "datasetLicenses": {
+    "wider_face": "WIDER FACE Research License"
+  },
+  "metrics": {
+    "bestValLoss": 0.0909
+  },
+  "checksumSha256": "28b367ac4740e7ed8d7e37290bd0c038a9c22fc5b0c41124f7f281c88358e92c",
+  "artifactPath": "weights\\face_detection.onnx",
+  "status": "EVALUATION"
+}

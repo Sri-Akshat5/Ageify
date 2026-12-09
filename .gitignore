@@ -1,0 +1,32 @@
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.local
+
+# Python / AI Engine
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+ai-engine/weights/*.pt
+ai-engine/weights/*.pth
+ai-engine/weights/*.onnx
+ai-engine/weights/*.onnx.data
+ai-engine/weights/checkpoints/
+ai-engine/weights/mivolo_v2/
+ai-engine/weights/mivolo_v2_onnx/
+ai-engine/weights/insightface/
+ai-engine/datasets/raw/
+ai-engine/datasets/processed/
+!ai-engine/weights/.gitkeep
+!ai-engine/datasets/.gitkeep
+
+# Node / React
+node_modules/
+frontend/dist/
+coverage/

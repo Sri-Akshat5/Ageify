@@ -1,0 +1,29 @@
+# Single-container Dockerfile for Hugging Face Spaces or standalone open-source deployment
+FROM node:20-alpine AS frontend-build
+WORKDIR /frontend
+COPY frontend/package.json ./
+RUN npm install
+COPY frontend/ ./
+RUN npm run build
+
+FROM python:3.11-slim
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgl1 \
+    libglib2.0-0 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY ai-engine/requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY ai-engine/ ./
+COPY --from=frontend-build /frontend/dist /app/static
+
+ENV AI_WEIGHTS_DIR=/app/weights
+ENV STATIC_DIR=/app/static
+ENV AI_DEVICE=cpu
+
+EXPOSE 7860
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
+

@@ -1,0 +1,20 @@
+{
+  "modelName": "facial_landmarks_68_cnn",
+  "modelType": "FACIAL_LANDMARKS",
+  "modelVersion": "1.0.0",
+  "architecture": "CustomLandmarkCNN",
+  "trainedAt": "2026-11-27T19:10:13.205390+00:00",
+  "datasetVersions": {
+    "landmarks_68": "1.0.0"
+  },
+  "datasetLicenses": {
+    "landmarks_68": "Research / Kaggle Cropped 68-pt"
+  },
+  "metrics": {
+    "nme": 0.12671,
+    "failureRateAt10Pct": 0.4896
+  },
+  "checksumSha256": "a23f5da5e2510c0f182eb8e5fb455d798e6493f69167a650bcf191d19406d83b",
+  "artifactPath": "ageverify-ai\\ai-engine\\weights\\facial_landmarks.onnx",
+  "status": "EVALUATION"
+}

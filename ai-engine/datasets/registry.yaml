@@ -1,0 +1,49 @@
+datasets:
+  wider_face:
+    version: "1.0.0"
+    task_type: "FACE_DETECTION"
+    license_name: "WIDER FACE Research License"
+    commercial_allowed: false
+    raw_path: "datasets/raw/wider_face"
+    identity_aware: false
+
+  landmarks_68:
+    version: "1.0.0"
+    task_type: "FACIAL_LANDMARKS"
+    license_name: "Research / Kaggle Cropped 68-pt"
+    commercial_allowed: false
+    raw_path: "datasets/raw/landmarks_68/new_data"
+    identity_aware: true
+
+  utkface:
+    version: "1.0.0"
+    task_type: "AGE_ESTIMATION"
+    license_name: "Non-Commercial Research"
+    commercial_allowed: false
+    raw_path: "datasets/raw/utkface"
+    identity_aware: false
+
+  agedb:
+    version: "1.0.0"
+    task_type: "AGE_ESTIMATION"
+    license_name: "Academic / Research Only"
+    commercial_allowed: false
+    raw_path: "datasets/raw/agedb"
+    identity_aware: true
+
+  fairface:
+    version: "1.0.0"
+    task_type: "AGE_ESTIMATION"
+    license_name: "CC BY 4.0 (Verify Image Terms)"
+    commercial_allowed: false
+    raw_path: "datasets/raw/fairface"
+    identity_aware: false
+
+  celeba_spoof:
+    version: "1.0.0"
+    task_type: "PASSIVE_LIVENESS"
+    license_name: "CelebA-Spoof Non-Commercial Research"
+    commercial_allowed: false
+    raw_path: "datasets/raw/celeba_spoof"
+    identity_aware: true
+

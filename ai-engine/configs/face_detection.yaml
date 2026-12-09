@@ -1,0 +1,14 @@
+model_name: "face_detection_cnn"
+model_version: "1.0.0"
+dataset: "wider_face"
+require_commercial_license: false
+input_size: 320
+batch_size: 16
+epochs: 30
+patience: 6
+learning_rate: 0.001
+seed: 42
+device: "auto"
+checkpoint_dir: "weights/checkpoints/face_detection"
+onnx_path: "weights/face_detection.onnx"
+
