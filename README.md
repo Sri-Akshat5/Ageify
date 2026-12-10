@@ -84,6 +84,26 @@ const data = await res.json();
 
 ---
 
+## Benchmark Results (Held-Out Stratified Test Set, n = 150)
+
+Evaluated across 6 age groups (`0-12`, `13-17`, `18-25`, `26-40`, `41-60`, `61+`, 25 images each) on the identity-based AgeDB + UTKFace test split using `python -m evaluation.benchmark --per-bucket 25`:
+
+| Metric | Value |
+| :--- | :--- |
+| **MAE** | **4.23 years** |
+| **RMSE** | **6.14 years** |
+| **CS@3 (within ±3 yrs)** | **53.3%** |
+| **CS@5 (within ±5 yrs)** | **68.7%** |
+| **False Adult Rejection Rate (18+)** | **0.0%** |
+| **False Adult Acceptance Rate (18+)** | **20.0%** |
+
+![Predicted vs Actual Age](docs/benchmarks/predicted_vs_actual.png)
+![Cumulative Score Curve](docs/benchmarks/cumulative_score_curve.png)
+![MAE by Age Group](docs/benchmarks/mae_by_age_group.png)
+![18+ Confusion Matrix](docs/benchmarks/confusion_matrix_18plus.png)
+
+---
+
 ## License & Model Terms
 - **Source Code:** Apache 2.0 ([LICENSE](LICENSE)).
 - **MiVOLO v2 ONNX (`Sam-Apostel/mivolo-v2-age-onnx`):** Apache 2.0.

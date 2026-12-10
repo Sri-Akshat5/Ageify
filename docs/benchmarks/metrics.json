@@ -1,0 +1,10 @@
+{
+  "mae": 4.2341,
+  "rmse": 6.1365,
+  "cs3": 0.5333,
+  "cs5": 0.6867,
+  "falseAdultAcceptanceRate": 0.2,
+  "falseAdultRejectionRate": 0.0,
+  "samplesEvaluated": 150,
+  "avgLatencyMs": 3101.23
+}
